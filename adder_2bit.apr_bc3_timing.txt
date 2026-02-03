@@ -1,0 +1,111 @@
+Path 1: MET Hold Check with Pin b_f_reg_1_/CLK 
+Endpoint:   b_f_reg_1_/D (v) checked with  leading edge of 'clk'
+Beginpoint: b[1]         (^) triggered by  leading edge of 'clk'
+Path Groups: {clk}
+Analysis View: default_hold_view
+Other End Arrival Time          1.100
++ Hold                          7.816
++ Phase Shift                   0.000
+= Required Time                 8.926
+  Arrival Time                  9.200
+  Slack Time                    0.274
+     Clock Rise Edge                      0.000
+     + Input Delay                        0.100
+     + Drive Adjustment                   1.900
+     = Beginpoint Arrival Time            2.000
+     Timing Path:
+     +--------------------------------------------------------------------------------+ 
+     |     Pin      | Edge |  Net |         Cell         | Delay | Arrival | Required | 
+     |              |      |      |                      |       |  Time   |   Time   | 
+     |--------------+------+------+----------------------+-------+---------+----------| 
+     | b[1]         |  ^   | b[1] |                      |       |   2.000 |    1.726 | 
+     | U24/A        |  ^   | b[1] | INVxp33_ASAP7_75t_R  | 0.100 |   2.100 |    1.826 | 
+     | U24/Y        |  v   | n14  | INVxp33_ASAP7_75t_R  | 7.100 |   9.200 |    8.926 | 
+     | b_f_reg_1_/D |  v   | n14  | DFFHQNx1_ASAP7_75t_R | 0.000 |   9.200 |    8.926 | 
+     +--------------------------------------------------------------------------------+ 
+     Clock Rise Edge                      0.000
+     + Drive Adjustment                   5.100
+     + Source Insertion Delay            -4.500
+     = Beginpoint Arrival Time            0.600
+     Other End Path:
+     +---------------------------------------------------------------------------------+ 
+     |      Pin       | Edge | Net |         Cell         | Delay | Arrival | Required | 
+     |                |      |     |                      |       |  Time   |   Time   | 
+     |----------------+------+-----+----------------------+-------+---------+----------| 
+     | clk            |  ^   | clk |                      |       |   0.600 |    0.874 | 
+     | b_f_reg_1_/CLK |  ^   | clk | DFFHQNx1_ASAP7_75t_R | 0.500 |   1.100 |    1.374 | 
+     +---------------------------------------------------------------------------------+ 
+Path 2: MET Hold Check with Pin b_f_reg_0_/CLK 
+Endpoint:   b_f_reg_0_/D (v) checked with  leading edge of 'clk'
+Beginpoint: b[0]         (^) triggered by  leading edge of 'clk'
+Path Groups: {clk}
+Analysis View: default_hold_view
+Other End Arrival Time          1.200
++ Hold                          7.692
++ Phase Shift                   0.000
+= Required Time                 8.902
+  Arrival Time                  9.400
+  Slack Time                    0.498
+     Clock Rise Edge                      0.000
+     + Input Delay                        0.100
+     + Drive Adjustment                   1.800
+     = Beginpoint Arrival Time            1.900
+     Timing Path:
+     +--------------------------------------------------------------------------------+ 
+     |     Pin      | Edge |  Net |         Cell         | Delay | Arrival | Required | 
+     |              |      |      |                      |       |  Time   |   Time   | 
+     |--------------+------+------+----------------------+-------+---------+----------| 
+     | b[0]         |  ^   | b[0] |                      |       |   1.900 |    1.402 | 
+     | U22/A        |  ^   | b[0] | INVxp33_ASAP7_75t_R  | 0.000 |   1.900 |    1.402 | 
+     | U22/Y        |  v   | n13  | INVxp33_ASAP7_75t_R  | 7.500 |   9.400 |    8.902 | 
+     | b_f_reg_0_/D |  v   | n13  | DFFHQNx1_ASAP7_75t_R | 0.000 |   9.400 |    8.902 | 
+     +--------------------------------------------------------------------------------+ 
+     Clock Rise Edge                      0.000
+     + Drive Adjustment                   5.100
+     + Source Insertion Delay            -4.500
+     = Beginpoint Arrival Time            0.600
+     Other End Path:
+     +---------------------------------------------------------------------------------+ 
+     |      Pin       | Edge | Net |         Cell         | Delay | Arrival | Required | 
+     |                |      |     |                      |       |  Time   |   Time   | 
+     |----------------+------+-----+----------------------+-------+---------+----------| 
+     | clk            |  ^   | clk |                      |       |   0.600 |    1.098 | 
+     | b_f_reg_0_/CLK |  ^   | clk | DFFHQNx1_ASAP7_75t_R | 0.600 |   1.200 |    1.698 | 
+     +---------------------------------------------------------------------------------+ 
+Path 3: MET Hold Check with Pin a_f_reg_1_/CLK 
+Endpoint:   a_f_reg_1_/D (v) checked with  leading edge of 'clk'
+Beginpoint: a[1]         (^) triggered by  leading edge of 'clk'
+Path Groups: {clk}
+Analysis View: default_hold_view
+Other End Arrival Time          1.100
++ Hold                          7.646
++ Phase Shift                   0.000
+= Required Time                 8.756
+  Arrival Time                  9.500
+  Slack Time                    0.744
+     Clock Rise Edge                      0.000
+     + Input Delay                        0.100
+     + Drive Adjustment                   1.800
+     = Beginpoint Arrival Time            1.900
+     Timing Path:
+     +--------------------------------------------------------------------------------+ 
+     |     Pin      | Edge |  Net |         Cell         | Delay | Arrival | Required | 
+     |              |      |      |                      |       |  Time   |   Time   | 
+     |--------------+------+------+----------------------+-------+---------+----------| 
+     | a[1]         |  ^   | a[1] |                      |       |   1.900 |    1.156 | 
+     | U23/A        |  ^   | a[1] | INVxp33_ASAP7_75t_R  | 0.000 |   1.900 |    1.156 | 
+     | U23/Y        |  v   | n12  | INVxp33_ASAP7_75t_R  | 7.600 |   9.500 |    8.756 | 
+     | a_f_reg_1_/D |  v   | n12  | DFFHQNx1_ASAP7_75t_R | 0.000 |   9.500 |    8.756 | 
+     +--------------------------------------------------------------------------------+ 
+     Clock Rise Edge                      0.000
+     + Drive Adjustment                   5.100
+     + Source Insertion Delay            -4.500
+     = Beginpoint Arrival Time            0.600
+     Other End Path:
+     +---------------------------------------------------------------------------------+ 
+     |      Pin       | Edge | Net |         Cell         | Delay | Arrival | Required | 
+     |                |      |     |                      |       |  Time   |   Time   | 
+     |----------------+------+-----+----------------------+-------+---------+----------| 
+     | clk            |  ^   | clk |                      |       |   0.600 |    1.344 | 
+     | a_f_reg_1_/CLK |  ^   | clk | DFFHQNx1_ASAP7_75t_R | 0.500 |   1.100 |    1.844 | 
+     +---------------------------------------------------------------------------------+ 

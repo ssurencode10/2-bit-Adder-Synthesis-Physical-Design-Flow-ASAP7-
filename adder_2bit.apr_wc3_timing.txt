@@ -1,0 +1,124 @@
+Path 1: MET Setup Check with Pin sum_reg_1_/CLK 
+Endpoint:   sum_reg_1_/D  (^) checked with  leading edge of 'clk'
+Beginpoint: b_f_reg_1_/QN (^) triggered by  leading edge of 'clk'
+Path Groups: {reg2reg}
+Analysis View: default_setup_view
+Other End Arrival Time          4.500
+- Setup                         8.788
++ Phase Shift                 500.000
+= Required Time               495.702
+- Arrival Time                 83.957
+= Slack Time                  411.745
+     Clock Rise Edge                      0.000
+     + Drive Adjustment                   5.100
+     + Source Insertion Delay            -5.643
+     = Beginpoint Arrival Time           -0.543
+     Timing Path:
+     +----------------------------------------------------------------------------------------+ 
+     |      Pin       | Edge |  Net   |          Cell           |  Delay | Arrival | Required | 
+     |                |      |        |                         |        |  Time   |   Time   | 
+     |----------------+------+--------+-------------------------+--------+---------+----------| 
+     | clk            |  ^   | clk    |                         |        |  -0.543 |  411.202 | 
+     | b_f_reg_1_/CLK |  ^   | clk    | DFFHQNx1_ASAP7_75t_R    |  0.500 |  -0.043 |  411.702 | 
+     | b_f_reg_1_/QN  |  ^   | b_f[1] | DFFHQNx1_ASAP7_75t_R    | 41.500 |  41.457 |  453.202 | 
+     | FE_RC_0_0/B    |  ^   | b_f[1] | XOR2xp5_ASAP7_75t_R     |  0.100 |  41.557 |  453.302 | 
+     | FE_RC_0_0/Y    |  ^   | n23    | XOR2xp5_ASAP7_75t_R     | 21.200 |  62.757 |  474.502 | 
+     | U31/C          |  ^   | n23    | NAND3xp33_ASAP7_75t_R   |  0.100 |  62.857 |  474.602 | 
+     | U31/Y          |  v   | n22    | NAND3xp33_ASAP7_75t_R   | 11.000 |  73.857 |  485.602 | 
+     | U32/C          |  v   | n22    | A2O1A1Ixp33_ASAP7_75t_R |  0.000 |  73.857 |  485.602 | 
+     | U32/Y          |  ^   | n9     | A2O1A1Ixp33_ASAP7_75t_R | 10.100 |  83.957 |  495.702 | 
+     | sum_reg_1_/D   |  ^   | n9     | DFFHQNx1_ASAP7_75t_R    |  0.000 |  83.957 |  495.702 | 
+     +----------------------------------------------------------------------------------------+ 
+     Clock Rise Edge                      0.000
+     + Drive Adjustment                   4.500
+     = Beginpoint Arrival Time            4.500
+     Other End Path:
+     +---------------------------------------------------------------------------------+ 
+     |      Pin       | Edge | Net |         Cell         | Delay | Arrival | Required | 
+     |                |      |     |                      |       |  Time   |   Time   | 
+     |----------------+------+-----+----------------------+-------+---------+----------| 
+     | clk            |  ^   | clk |                      |       |   4.500 | -407.245 | 
+     | sum_reg_1_/CLK |  ^   | clk | DFFHQNx1_ASAP7_75t_R | 0.000 |   4.500 | -407.245 | 
+     +---------------------------------------------------------------------------------+ 
+Path 2: MET Setup Check with Pin cout_reg/CLK 
+Endpoint:   cout_reg/D    (^) checked with  leading edge of 'clk'
+Beginpoint: b_f_reg_0_/QN (v) triggered by  leading edge of 'clk'
+Path Groups: {reg2reg}
+Analysis View: default_setup_view
+Other End Arrival Time          4.500
+- Setup                         9.428
++ Phase Shift                 500.000
+= Required Time               495.062
+- Arrival Time                 82.857
+= Slack Time                  412.205
+     Clock Rise Edge                      0.000
+     + Drive Adjustment                   5.100
+     + Source Insertion Delay            -5.643
+     = Beginpoint Arrival Time           -0.543
+     Timing Path:
+     +--------------------------------------------------------------------------------------+ 
+     |      Pin       | Edge |  Net   |         Cell          |  Delay | Arrival | Required | 
+     |                |      |        |                       |        |  Time   |   Time   | 
+     |----------------+------+--------+-----------------------+--------+---------+----------| 
+     | clk            |  ^   | clk    |                       |        |  -0.543 |  411.662 | 
+     | b_f_reg_0_/CLK |  ^   | clk    | DFFHQNx1_ASAP7_75t_R  |  0.600 |   0.057 |  412.262 | 
+     | b_f_reg_0_/QN  |  v   | b_f[0] | DFFHQNx1_ASAP7_75t_R  | 46.300 |  46.357 |  458.562 | 
+     | U27/B          |  v   | b_f[0] | NAND3xp33_ASAP7_75t_R |  0.100 |  46.457 |  458.662 | 
+     | U27/Y          |  ^   | n17    | NAND3xp33_ASAP7_75t_R | 13.100 |  59.557 |  471.762 | 
+     | U28/B          |  ^   | n17    | NAND2xp5_ASAP7_75t_R  |  0.000 |  59.557 |  471.762 | 
+     | U28/Y          |  v   | n19    | NAND2xp5_ASAP7_75t_R  |  9.200 |  68.757 |  480.962 | 
+     | U18/B2         |  v   | n19    | OAI22xp33_ASAP7_75t_R |  0.000 |  68.757 |  480.962 | 
+     | U18/Y          |  ^   | n10    | OAI22xp33_ASAP7_75t_R | 14.100 |  82.857 |  495.062 | 
+     | cout_reg/D     |  ^   | n10    | DFFHQNx1_ASAP7_75t_R  |  0.000 |  82.857 |  495.062 | 
+     +--------------------------------------------------------------------------------------+ 
+     Clock Rise Edge                      0.000
+     + Drive Adjustment                   4.500
+     = Beginpoint Arrival Time            4.500
+     Other End Path:
+     +-------------------------------------------------------------------------------+ 
+     |     Pin      | Edge | Net |         Cell         | Delay | Arrival | Required | 
+     |              |      |     |                      |       |  Time   |   Time   | 
+     |--------------+------+-----+----------------------+-------+---------+----------| 
+     | clk          |  ^   | clk |                      |       |   4.500 | -407.705 | 
+     | cout_reg/CLK |  ^   | clk | DFFHQNx1_ASAP7_75t_R | 0.000 |   4.500 | -407.705 | 
+     +-------------------------------------------------------------------------------+ 
+Path 3: MET Setup Check with Pin sum_reg_0_/CLK 
+Endpoint:   sum_reg_0_/D  (^) checked with  leading edge of 'clk'
+Beginpoint: b_f_reg_0_/QN (^) triggered by  leading edge of 'clk'
+Path Groups: {reg2reg}
+Analysis View: default_setup_view
+Other End Arrival Time          4.500
+- Setup                         9.198
++ Phase Shift                 500.000
+= Required Time               495.292
+- Arrival Time                 68.257
+= Slack Time                  427.035
+     Clock Rise Edge                      0.000
+     + Drive Adjustment                   5.100
+     + Source Insertion Delay            -5.643
+     = Beginpoint Arrival Time           -0.543
+     Timing Path:
+     +--------------------------------------------------------------------------------------+ 
+     |      Pin       | Edge |  Net   |         Cell          |  Delay | Arrival | Required | 
+     |                |      |        |                       |        |  Time   |   Time   | 
+     |----------------+------+--------+-----------------------+--------+---------+----------| 
+     | clk            |  ^   | clk    |                       |        |  -0.543 |  426.492 | 
+     | b_f_reg_0_/CLK |  ^   | clk    | DFFHQNx1_ASAP7_75t_R  |  0.600 |   0.057 |  427.092 | 
+     | b_f_reg_0_/QN  |  ^   | b_f[0] | DFFHQNx1_ASAP7_75t_R  | 46.200 |  46.257 |  473.292 | 
+     | U21/B          |  ^   | b_f[0] | NAND2xp33_ASAP7_75t_R |  0.100 |  46.357 |  473.392 | 
+     | U21/Y          |  v   | n16    | NAND2xp33_ASAP7_75t_R | 11.800 |  58.157 |  485.192 | 
+     | U20/B          |  v   | n16    | OAI21xp33_ASAP7_75t_R |  0.000 |  58.157 |  485.192 | 
+     | U20/Y          |  ^   | n15    | OAI21xp33_ASAP7_75t_R | 10.100 |  68.257 |  495.292 | 
+     | sum_reg_0_/D   |  ^   | n15    | DFFHQNx1_ASAP7_75t_R  |  0.000 |  68.257 |  495.292 | 
+     +--------------------------------------------------------------------------------------+ 
+     Clock Rise Edge                      0.000
+     + Drive Adjustment                   4.500
+     = Beginpoint Arrival Time            4.500
+     Other End Path:
+     +---------------------------------------------------------------------------------+ 
+     |      Pin       | Edge | Net |         Cell         | Delay | Arrival | Required | 
+     |                |      |     |                      |       |  Time   |   Time   | 
+     |----------------+------+-----+----------------------+-------+---------+----------| 
+     | clk            |  ^   | clk |                      |       |   4.500 | -422.535 | 
+     | sum_reg_0_/CLK |  ^   | clk | DFFHQNx1_ASAP7_75t_R | 0.000 |   4.500 | -422.535 | 
+     +---------------------------------------------------------------------------------+ 
